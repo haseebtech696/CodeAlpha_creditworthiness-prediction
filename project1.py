@@ -10,7 +10,7 @@ df = pd.read_csv("project1.csv")
 check_null = df.isnull().sum()
 print(check_null)
 
-
+#NEw commit added
 df.fillna(df.mean(), inplace=True)
 # print(df.isnull().sum())
 
